@@ -1,0 +1,31 @@
+.center-movie {
+    display: flex;
+    justify-content: center;
+    height: 240px;
+}
+
+.main-container-header {
+    width: 700px;
+    height: 320px;
+    display: flex;
+    overflow: hidden;
+}
+
+.movie-image img {
+    position: relative;
+    width: 700px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.movie-image button {
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    color: wheat;
+}
+
+.HandleClcik {
+    display: flex;
+}

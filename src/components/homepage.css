@@ -1,0 +1,62 @@
+.main-container {
+    width: 850px;
+    display: flex;
+    padding: 20px 40px;
+    overflow-x: auto;
+    transition: transform 0.5s ease;
+    scrollbar-width: none;
+}
+
+.new-realse {
+    position: relative;
+    top: 70px;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.vid-container img {
+    border-radius: 20px;
+    margin: 11px;
+    transition: transform 0.5s ease;
+}
+
+
+.vid-container img:hover {
+    transform: scale(1.1);
+}
+
+.vid-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.arrow-btn {
+    cursor: pointer;
+}
+
+.movie {
+    height: 102vh;
+    border: 1px solid rgb(49, 46, 46);
+}
+
+.arrow-btn button {
+    width: 30px;
+    border: 1px solid rgb(49, 46, 46);
+    border-radius: 50%;
+    margin: 10px;
+    background-color: #141414;
+    color: aliceblue;
+}
+
+.movie-header-screen {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    flex: 1;
+    height: 200px
+}
+
+.center {
+    width: 400px;
+}
